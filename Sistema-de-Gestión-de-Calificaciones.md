@@ -1,0 +1,2 @@
+El problema que resuelve mi sistema es el siguiente: Una institución educativa requiere un sistema para que los profesores registren calificaciones, los estudiantes consulten sus notas y los administradores generen reportes de rendimiento académico.
+La solución está desarrollada en Java con arquitectura backend, donde la interacción se realiza por consola y los datos se almacenan en MongoDB Atlas.
